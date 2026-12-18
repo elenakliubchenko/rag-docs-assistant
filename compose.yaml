@@ -1,0 +1,24 @@
+services:
+  app:
+    build:
+      context: .
+      target: app
+    ports:
+      - "127.0.0.1:${PORT:-8000}:8000"
+    environment:
+      # Taken from your shell if set; search works without it, answers need it.
+      - ANTHROPIC_API_KEY
+      - CLAUDE_MODEL
+      - CLAUDE_EFFORT
+    volumes:
+      - ./docs:/app/docs:ro   # edit or add documents without rebuilding; restart to re-index
+      - index:/data
+
+  test:
+    profiles: ["test"]
+    build:
+      context: .
+      target: test
+
+volumes:
+  index:

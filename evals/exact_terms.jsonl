@@ -1,0 +1,8 @@
+{"q": "SEV2", "role": "engineer", "expect": "incident-response.md", "section": "Severity"}
+{"q": "E3 Berlin", "role": "hr", "expect": "salary-bands.md"}
+{"q": "phishing@quillmark.example", "role": "employee", "expect": "security-policy.md", "section": "Phishing"}
+{"q": "pnpm setup:dev", "role": "engineer", "expect": "engineering-onboarding.md", "section": "Local environment"}
+{"q": "/incident new", "role": "engineer", "expect": "incident-response.md", "section": "Declaring"}
+{"q": "Work abroad form", "role": "employee", "expect": "remote-work.md", "section": "another country"}
+{"q": "€150 coworking", "role": "employee", "expect": "remote-work.md", "section": "Home office"}
+{"q": "keeping in touch days", "role": "employee", "expect": "parental-leave.md", "section": "During your leave"}

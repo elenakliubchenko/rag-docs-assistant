@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Handbook assistant (demo)</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>Handbook assistant</h1>
+    <p class="note">Demo for Quillmark, a made-up company. Answers come only from its handbook, with sources.</p>
+  </div>
+  <label class="role">Signed in as
+    <select id="role">
+      <option value="employee">Employee</option>
+      <option value="engineer">Engineer</option>
+      <option value="manager">Manager</option>
+      <option value="hr">People team (HR)</option>
+    </select>
+  </label>
+</header>
+
+<main>
+  <section class="chat">
+    <div id="log" aria-live="polite"></div>
+    <div class="examples" id="examples">
+      <button>How many vacation days do I get?</button>
+      <button>What's the hotel limit in Paris?</button>
+      <button>Can I work from Brazil for a month?</button>
+      <button>What is the salary range for a senior engineer?</button>
+    </div>
+    <form id="form">
+      <input id="input" autocomplete="off" maxlength="2000" placeholder="Ask about time off, expenses, security...">
+      <button type="submit">Ask</button>
+    </form>
+  </section>
+
+  <aside>
+    <h2>Documents you can read</h2>
+    <ul id="docs"></ul>
+    <p class="note">Switch the role to see access control: an employee never gets HR or manager documents, not even inside the search results the model sees.</p>
+  </aside>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

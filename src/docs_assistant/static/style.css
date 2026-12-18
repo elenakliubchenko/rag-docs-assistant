@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.5 "Segoe UI", system-ui, sans-serif; color: #1f2a2e; background: #f5f3ee; }
+header { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; padding: 20px 28px; background: #fff; border-bottom: 1px solid #e2ddd2; }
+h1 { margin: 0; font-size: 22px; }
+h2 { margin: 0 0 8px; font-size: 15px; }
+.note { margin: 4px 0 0; color: #66706f; font-size: 13px; }
+.role { font-size: 13px; color: #66706f; }
+.role select { margin-left: 6px; font: inherit; padding: 6px 8px; border: 1px solid #cfc9bc; border-radius: 6px; background: #fff; color: #1f2a2e; }
+main { display: grid; grid-template-columns: 1fr 280px; gap: 24px; max-width: 1100px; margin: 24px auto; padding: 0 24px; }
+.chat { display: flex; flex-direction: column; gap: 12px; }
+#log { display: flex; flex-direction: column; gap: 12px; }
+.msg { padding: 12px 16px; border-radius: 10px; max-width: 85%; white-space: pre-wrap; }
+.msg.user { align-self: flex-end; background: #2f6f62; color: #fff; }
+.msg.bot { align-self: flex-start; background: #fff; border: 1px solid #e2ddd2; }
+.msg.error { border-color: #d8a39a; background: #fbefec; }
+.msg sup { color: #2f6f62; font-weight: 600; margin-left: 1px; }
+.sources { margin-top: 10px; display: flex; flex-direction: column; gap: 6px; white-space: normal; }
+.source { font-size: 13px; border-left: 3px solid #2f6f62; padding: 4px 10px; background: #f3f7f5; }
+.source b { display: block; }
+.source q { display: block; color: #4b5655; quotes: none; margin-top: 2px; }
+.searched { font-size: 12px; color: #8a918f; margin-top: 8px; white-space: normal; }
+.examples { display: flex; flex-wrap: wrap; gap: 8px; }
+.examples button { font: inherit; font-size: 13px; border: 1px solid #cfc9bc; background: #fff; border-radius: 16px; padding: 5px 12px; cursor: pointer; }
+form { display: flex; gap: 8px; }
+#input { flex: 1; font: inherit; padding: 10px 12px; border: 1px solid #cfc9bc; border-radius: 8px; }
+form button { font: inherit; padding: 10px 18px; border: 0; border-radius: 8px; background: #2f6f62; color: #fff; cursor: pointer; }
+form button:disabled { opacity: .6; cursor: default; }
+aside { background: #fff; border: 1px solid #e2ddd2; border-radius: 10px; padding: 16px; align-self: start; }
+aside ul { margin: 0; padding-left: 18px; font-size: 13px; }
+aside li span { color: #8a918f; }
+@media (max-width: 800px) { main { grid-template-columns: 1fr; } }

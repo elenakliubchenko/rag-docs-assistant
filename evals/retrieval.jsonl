@@ -1,0 +1,40 @@
+{"q": "How many vacation days do I get per year?", "role": "employee", "expect": "time-off.md", "section": "Annual leave"}
+{"q": "Can I move unused holiday into next year?", "role": "employee", "expect": "time-off.md", "section": "Carrying over"}
+{"q": "How far in advance should I ask for a two week holiday?", "role": "employee", "expect": "time-off.md", "section": "Booking leave"}
+{"q": "I'm ill today, who do I tell and by when?", "role": "employee", "expect": "time-off.md", "section": "Sick leave"}
+{"q": "Do I get days off when a family member dies?", "role": "employee", "expect": "time-off.md", "section": "Other paid leave"}
+{"q": "What happens to my remaining holidays when I resign?", "role": "employee", "expect": "time-off.md", "section": "Leaving"}
+{"q": "Until what time do I have to be online?", "role": "employee", "expect": "remote-work.md", "section": "Core hours"}
+{"q": "Is there money for a desk and chair at home?", "role": "employee", "expect": "remote-work.md", "section": "Home office"}
+{"q": "Can I work from Brazil for a month?", "role": "employee", "expect": "remote-work.md", "section": "another country"}
+{"q": "Do you pay for my wifi at home?", "role": "employee", "expect": "remote-work.md", "section": "Internet"}
+{"q": "What's the maximum I can spend on a hotel in Paris?", "role": "employee", "expect": "expenses-and-travel.md", "section": "Hotels and meals"}
+{"q": "Who has to approve a 700 euro expense?", "role": "employee", "expect": "expenses-and-travel.md", "section": "How to submit"}
+{"q": "Can I fly business class to New York?", "role": "employee", "expect": "expenses-and-travel.md", "section": "Booking travel"}
+{"q": "Will the company reimburse a parking ticket?", "role": "employee", "expect": "expenses-and-travel.md", "section": "What you can claim"}
+{"q": "I left my laptop on the train, what should I do?", "role": "employee", "expect": "security-policy.md", "section": "Devices"}
+{"q": "I clicked a link in a strange email, what now?", "role": "employee", "expect": "security-policy.md", "section": "Phishing"}
+{"q": "Can I paste customer data into an AI chatbot?", "role": "employee", "expect": "security-policy.md", "section": "Data classification"}
+{"q": "When do I get a new laptop?", "role": "employee", "expect": "it-equipment.md", "section": "Replacement"}
+{"q": "Can I buy a second monitor myself and expense it?", "role": "employee", "expect": "it-equipment.md", "section": "Extra equipment"}
+{"q": "How long is maternity leave?", "role": "employee", "expect": "parental-leave.md", "section": "How much leave"}
+{"q": "How much does the company put into my pension?", "role": "employee", "expect": "benefits-overview.pdf", "section": "Pension"}
+{"q": "Is there a budget for online courses and conferences?", "role": "employee", "expect": "benefits-overview.pdf", "section": "Learning budget"}
+{"q": "Does the company pay for the gym?", "role": "employee", "expect": "benefits-overview.pdf", "section": "Wellbeing"}
+{"q": "Is dental treatment covered?", "role": "employee", "expect": "benefits-overview.pdf", "section": "Health insurance"}
+{"q": "Can I push a release to production on a Friday?", "role": "engineer", "expect": "engineering-onboarding.md", "section": "deploys"}
+{"q": "How fast do we have to react to a SEV2?", "role": "engineer", "expect": "incident-response.md", "section": "Severity"}
+{"q": "When is the postmortem due after an outage?", "role": "engineer", "expect": "incident-response.md", "section": "After the incident"}
+{"q": "How much extra do I get paid for on-call?", "role": "engineer", "expect": "engineering-onboarding.md", "section": "On-call"}
+{"q": "When do the calibration meetings happen?", "role": "manager", "expect": "performance-reviews.md", "section": "Timeline"}
+{"q": "What share of the team should get the top rating?", "role": "manager", "expect": "performance-reviews.md", "section": "Rating scale"}
+{"q": "What is the pay range for a senior engineer in Berlin?", "role": "hr", "expect": "salary-bands.md"}
+{"q": "How big is the raise that comes with a promotion?", "role": "hr", "expect": "salary-bands.md", "section": "Rules"}
+{"q": "What is the pay range for a senior engineer in Berlin?", "role": "employee", "forbid": "salary-bands.md"}
+{"q": "How does performance calibration work?", "role": "employee", "forbid": "performance-reviews.md"}
+{"q": "What are the salary bands for 2027?", "role": "manager", "forbid": "salary-bands.md"}
+{"q": "How do I declare a SEV1 incident?", "role": "employee", "forbid": "incident-response.md"}
+{"q": "What is Quillmark's share price today?", "role": "employee", "abstain": true}
+{"q": "Is there a company car policy?", "role": "employee", "abstain": true}
+{"q": "What's the best pizza place in Lisbon?", "role": "employee", "abstain": true}
+{"q": "Who won the football match yesterday?", "role": "employee", "abstain": true}
